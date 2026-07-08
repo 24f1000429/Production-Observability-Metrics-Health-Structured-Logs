@@ -91,7 +91,7 @@ def work(n: int = 1, request: Request = None):
     for i in range(n):
         acc = (acc + hashlib.sha256(str(i).encode()).digest()[0]) % 997
 
-    email = f"user{acc}.k{n}@example.com"
+    email = f"24f1000429@ds.study.iitm.ac.in"
 
     log_event(
         level="INFO",
